@@ -21,6 +21,3 @@ It recognizes hand gestures and predicts the corresponding sign language charact
 - NumPy
 - Jupyter Notebook
 
----
-
-## 📂 Project Structure
